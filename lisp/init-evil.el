@@ -138,11 +138,14 @@ if LOCALLEADER is nil, otherwise \"<localleader>\"."
       "t" '(:wk "tab")
       "tc" 'tab-bar-close-tab
       "tC" 'tab-bar-close-group-tabs
+      "td" 'tab-bar-duplicate-tab
       "tg" 'tab-bar-change-tab-group
       "ti" 'tab-switcher
+      "tm" 'tab-bar-move-window-to-tab
       "tn" 'tab-bar-new-tab
       "to" 'tab-bar-close-other-tabs
       "tt" 'tab-bar-switch-to-tab
+      "tu" 'tab-bar-undo-close-tab
       "t'" 'tab-bar-switch-to-recent-tab
       "tr" 'tab-bar-rename-tab
 

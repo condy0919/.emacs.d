@@ -236,17 +236,20 @@ AI 辅助用的是 `gptel`（配了 DeepSeek 后端，凭据走 `auth-source`）
 
 与标签页 (Tab) 相关的 `Leader` 键绑定如下：
 
-| key           | function                                              |
-|---------------|-------------------------------------------------------|
-| <kbd>tc</kbd> | `tab-bar-close-tab` 关闭当前标签页                    |
-| <kbd>tC</kbd> | `tab-bar-close-group-tabs` 关闭当前标签组的所有标签页 |
-| <kbd>tg</kbd> | `tab-bar-change-tab-group` 修改当前标签页的分组       |
-| <kbd>ti</kbd> | `tab-switcher` 切换标签页                             |
-| <kbd>tn</kbd> | `tab-bar-new-tab` 新建标签页                          |
-| <kbd>to</kbd> | `tab-bar-close-other-tabs` 关闭其他标签页             |
-| <kbd>tt</kbd> | `tab-bar-switch-to-tab` 切换到指定的标签页            |
-| <kbd>t'</kbd> | `tab-bar-switch-to-recent-tab` 切换到最近访问的标签页 |
-| <kbd>tr</kbd> | `tab-bar-rename-tab` 重命名当前标签页                 |
+| key           | function                                                |
+|---------------|---------------------------------------------------------|
+| <kbd>tc</kbd> | `tab-bar-close-tab` 关闭当前标签页                      |
+| <kbd>tC</kbd> | `tab-bar-close-group-tabs` 关闭当前标签组的所有标签页   |
+| <kbd>td</kbd> | `tab-bar-duplicate-tab` 克隆当前标签页                  |
+| <kbd>tg</kbd> | `tab-bar-change-tab-group` 修改当前标签页的分组         |
+| <kbd>ti</kbd> | `tab-switcher` 切换标签页                               |
+| <kbd>tm</kbd> | `tab-bar-move-window-to-tab` 将当前窗口拆分为独立标签页 |
+| <kbd>tn</kbd> | `tab-bar-new-tab` 新建标签页                            |
+| <kbd>to</kbd> | `tab-bar-close-other-tabs` 关闭其他标签页               |
+| <kbd>tt</kbd> | `tab-bar-switch-to-tab` 切换到指定的标签页              |
+| <kbd>tu</kbd> | `tab-bar-undo-close-tab` 恢复最近关闭的标签页           |
+| <kbd>t'</kbd> | `tab-bar-switch-to-recent-tab` 切换到最近访问的标签页   |
+| <kbd>tr</kbd> | `tab-bar-rename-tab` 重命名当前标签页                   |
 
 与项目相关的 `Leader` 键绑定如下：
 
