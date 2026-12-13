@@ -36,8 +36,10 @@ specification. The first line should be no more than 68 characters."
     :use-tools nil)
 
   (defun gptel-commit ()
-    "Generate Git commit message with gptel."
+    "Generate a message from staged changes in a Git commit buffer."
     (interactive)
+    (unless (bound-and-true-p git-commit-mode)
+      (user-error "Not editing a Git commit message"))
     (require 'magit-process)
     (if-let* ((lines (magit-git-lines "diff" "--cached"))
               (changes (string-join lines "\n")))
