@@ -58,6 +58,7 @@ git clone --depth 1 https://github.com/condy0919/.emacs.d ~/.emacs.d
 - `hunspell` (optional) 拼写检查，目前仅在 `git-commit-mode` 下默认启用
 - `rg` 更快的 `grep`
 - `cmake` `c++` 项目的构建工具
+- Graphviz 的 `dot`（可选），用于执行 Org Babel 的 `dot` 代码块
 - `clangd` / `ccls` / `rust-analyzer` (optional) 对应语言的 LSP 后端
 - `git` 这个就不用说了吧？
 - `gcc` 这个就不用说了吧？
