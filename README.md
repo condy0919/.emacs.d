@@ -371,7 +371,8 @@ Git 相关的 `Leader` 键绑定：
 
 - `cmake-mode` 可使用 `company-cmake` 进行符号补全，配合 `cmake-font-lock` 高亮，`C-c d` 查看 CMake 帮助
 - 部分常用 `snippet`，如 `ifndef`、`externC`、`main`、`mv`、`cp`、`ns` 等，详细列表见 [`init-cpp.el`](lisp/lang/init-cpp.el)
-- `cmake-mode` 内置了 `lib`、`umbrella`、`comp`、`test`、`bench`、`presets` 等现代 CMake 模板
+- `cmake-mode` 下可展开 `lib`、`umbrella`、`comp`、`test`、`bench`、`exe` 和 `fetch` 等 Tempo 模板
+- 用 `js-json-mode` 或 `json-ts-mode` 编辑 `CMakePresets.json` 或 `CMakeUserPresets.json` 时可展开 `presets` 模板
 
 ## rust-mode
 
