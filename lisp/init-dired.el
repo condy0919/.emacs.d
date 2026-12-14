@@ -13,6 +13,7 @@
          ("C-c C-e"   . wdired-change-to-wdired-mode))
   :custom
   (dired-dwim-target t)
+  (dired-free-space nil)
   (dired-mouse-drag-files t)
   (dired-kill-when-opening-new-dired-buffer t)
   ;; Dont prompt about killing buffer visiting delete file
