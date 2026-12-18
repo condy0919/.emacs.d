@@ -65,6 +65,7 @@
   :ensure nil
   :hook (gnus-group-mode . gnus-topic-mode)
   :custom
+  (gnus-permanently-visible-groups (rx string-start "nnselect:"))
   ;;          indentation ------------.
   ;;  #      process mark ----------. |
   ;;                level --------. | |
