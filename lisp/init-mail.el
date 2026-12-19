@@ -73,8 +73,7 @@
   :custom
   (gnus-permanently-visible-groups (rx string-start "nnselect:"))
   ;; Show unread counts and indent group names by topic.
-  (gnus-group-line-format "%S%p%M%3(%5y%): %P%4(%B%G%)\n")
-  (gnus-group-sort-function '(gnus-group-sort-by-level gnus-group-sort-by-alphabet)))
+  (gnus-group-line-format "%S%p%M%3(%5y%): %P%4(%B%G%)\n"))
 
 ;; Summary mode commands for Gnus
 (use-package gnus-sum
