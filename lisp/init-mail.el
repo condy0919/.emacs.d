@@ -104,10 +104,6 @@
                                 gnus-thread-sort-by-most-recent-date))
   (gnus-subthread-sort-functions '(gnus-thread-sort-by-number
                                    gnus-thread-sort-by-date))
-  ;; Viewing
-  (gnus-view-pseudos 'automatic)
-  (gnus-view-pseudos-separately t)
-  (gnus-view-pseudo-asynchronously t)
   ;; No auto select
   (gnus-auto-select-first nil)
   (gnus-auto-select-next nil)
