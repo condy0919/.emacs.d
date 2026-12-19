@@ -104,7 +104,8 @@
                                 gnus-thread-sort-by-most-recent-date))
   (gnus-subthread-sort-functions '(gnus-thread-sort-by-number
                                    gnus-thread-sort-by-date))
-  ;; No auto select
+  ;; Navigation
+  (gnus-summary-goto-unread t)
   (gnus-auto-select-first nil)
   (gnus-auto-select-next nil)
   (gnus-paging-select-next nil))
