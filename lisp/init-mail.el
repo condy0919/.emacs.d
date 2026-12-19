@@ -38,17 +38,18 @@
   ;;; Article mode for Gnus
   (gnus-visible-headers (rx line-start (or "From"
                                            "Subject"
+                                           "Reply-To"
                                            "Mail-Followup-To"
                                            "Date"
                                            "To"
                                            "Cc"
+                                           "List-Id"
+                                           "List-Post"
                                            "Newsgroups"
                                            "User-Agent"
                                            "X-Mailer"
                                            "X-Newsreader")
                             ":"))
-  (gnus-article-sort-functions '((not gnus-article-sort-by-number)
-                                 (not gnus-article-sort-by-date)))
   (gnus-article-browse-delete-temp t)
   ;; Display more MIME stuff
   (gnus-mime-display-multipart-related-as-mixed t)
@@ -104,8 +105,12 @@
   (gnus-thread-indent-level 2)
   (gnus-thread-hide-subtree nil)
   ;; Sorting
-  (gnus-thread-sort-functions '(gnus-thread-sort-by-most-recent-date))
-  (gnus-subthread-sort-functions '(gnus-thread-sort-by-date))
+  (gnus-article-sort-functions '((not gnus-article-sort-by-number)
+                                 (not gnus-article-sort-by-date)))
+  (gnus-thread-sort-functions '(gnus-thread-sort-by-number
+                                gnus-thread-sort-by-most-recent-date))
+  (gnus-subthread-sort-functions '(gnus-thread-sort-by-number
+                                   gnus-thread-sort-by-date))
   ;; Viewing
   (gnus-view-pseudos 'automatic)
   (gnus-view-pseudos-separately t)
