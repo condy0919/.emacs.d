@@ -94,14 +94,9 @@
   (gnus-simplify-subject-functions '(gnus-simplify-subject-re gnus-simplify-whitespace))
   (gnus-summary-thread-gathering-function 'gnus-gather-threads-by-subject)
   ;; Filling in threads
-  ;; 2 old articles are enough for memory
-  (gnus-fetch-old-headers 2)
-  (gnus-fetch-old-ephemeral-headers 2)
   (gnus-build-sparse-threads 'some)
-  ;; More threading
-  (gnus-show-threads t)
-  (gnus-thread-indent-level 2)
-  (gnus-thread-hide-subtree nil)
+  (gnus-refer-thread-limit-to-thread t)
+  (gnus-refer-thread-limit 1000)
   ;; Sorting
   (gnus-article-sort-functions '((not gnus-article-sort-by-number)
                                  (not gnus-article-sort-by-date)))
