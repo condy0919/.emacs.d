@@ -54,8 +54,10 @@
                                            "X-Newsreader")
                             ":"))
   (gnus-article-browse-delete-temp t)
-  ;; Display more MIME stuff
+  ;; Expose embedded images and other related MIME parts separately.
   (gnus-mime-display-multipart-related-as-mixed t)
+  ;; Prefer plain text when a message offers multiple MIME alternatives.
+  (mm-discouraged-alternatives '("text/html" "text/richtext"))
   ;;; Asynchronous support for Gnus
   (gnus-asynchronous t)
   (gnus-use-header-prefetch t)
