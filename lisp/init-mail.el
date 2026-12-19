@@ -9,6 +9,9 @@
 (use-package gnus
   :ensure nil
   :commands gnus gnus-unplugged gnus-agent-batch
+  :init
+  ;; Log IMAP commands to *imap log* when Emacs starts with --debug-init.
+  (setq nnimap-record-commands init-file-debug)
   :custom
   (gnus-use-cache t)
   (gnus-use-scoring nil)
