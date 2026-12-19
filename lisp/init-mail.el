@@ -72,14 +72,8 @@
   :hook (gnus-group-mode . gnus-topic-mode)
   :custom
   (gnus-permanently-visible-groups (rx string-start "nnselect:"))
-  ;;          indentation ------------.
-  ;;  #      process mark ----------. |
-  ;;                level --------. | |
-  ;;           subscribed ------. | | |
-  ;;  %          new mail ----. | | | |
-  ;;  *   marked articles --. | | | | |
-  ;;                        | | | | | |  Ticked    New     Unread  open-status Group
-  (gnus-group-line-format "%M%m%S%L%p%P %1(%7i%) %3(%7U%) %3(%7y%) %4(%B%-45G%) %d\n")
+  ;; Show unread counts and indent group names by topic.
+  (gnus-group-line-format "%S%p%M%3(%5y%): %P%4(%B%G%)\n")
   (gnus-group-sort-function '(gnus-group-sort-by-level gnus-group-sort-by-alphabet)))
 
 ;; Summary mode commands for Gnus
